@@ -1,0 +1,23 @@
+Research Session — 2026-03-29 10:25:29
+============================================================
+
+TOPIC: Reinforcement learning
+TIME: 2026-03-29 10:25:21
+MODE: auto
+SUMMARY:
+reinforcement learning is one of the three basic machine learning paradigms. reinforcement learning involves training an agent through interactions with its environment. the agent makes decisions between trying new actions to learn more about the environment. reinforcement learning is modeled as a Markov decision process.
+SOURCES:
+  - https://en.wikipedia.org/wiki/Reinforcement_learning
+
+----------------------------------------
+
+TOPIC: Neural network
+TIME: 2026-03-29 10:25:29
+MODE: wikipedia
+SUMMARY:
+neurons can be either biological cells or mathematical models. a biological neural network is a physical structure found in brains and complex nervous systems. a given neuron can be connected to hundreds of thousands of synapses.
+SOURCES:
+  - https://en.wikipedia.org/wiki/Neural_network
+
+----------------------------------------
+

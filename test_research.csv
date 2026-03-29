@@ -1,0 +1,3 @@
+topic,mode,summary,sources,time
+Reinforcement learning,auto,reinforcement learning is one of the three basic machine learning paradigms. reinforcement learning involves training an agent through interactions with its environment. the agent makes decisions between trying new actions to learn more about the environment. reinforcement learning is modeled as a Markov decision process.,https://en.wikipedia.org/wiki/Reinforcement_learning,2026-03-29 10:25:21
+Neural network,wikipedia,neurons can be either biological cells or mathematical models. a biological neural network is a physical structure found in brains and complex nervous systems. a given neuron can be connected to hundreds of thousands of synapses.,https://en.wikipedia.org/wiki/Neural_network,2026-03-29 10:25:29
